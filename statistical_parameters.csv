@@ -1,0 +1,208 @@
+treatment,statistic,column,value
+P addition treatment,Mean value,ammonium N,5.5
+P addition treatment,Mean value,Nase,1.2
+P addition treatment,Mean value,nifH,0.68
+P addition treatment,Mean value,cbbL,4.86
+P addition treatment,Mean value,DOC,7.31
+P addition treatment,Mean value,amoA,5.059
+P addition treatment,Mean value,NOxˉ–N,4.828
+P addition treatment,Mean value,LMWOA,0.584
+P addition treatment,Mean value,AP,6.497
+P addition treatment,Mean value,pH,8.372
+P addition treatment,Mean value,gcd,6.127
+P addition treatment,Mean value,mRNA-cbbL,6.123
+P addition treatment,Mean value,TOC,2.878
+P addition treatment,Standard deviation,ammonium N,1.6
+P addition treatment,Standard deviation,Nase,0.2
+P addition treatment,Standard deviation,nifH,0.23
+P addition treatment,Standard deviation,cbbL,1.52
+P addition treatment,Standard deviation,DOC,2.02
+P addition treatment,Standard deviation,amoA,3.074
+P addition treatment,Standard deviation,NOxˉ–N,2.832
+P addition treatment,Standard deviation,LMWOA,0.158
+P addition treatment,Standard deviation,AP,0.611
+P addition treatment,Standard deviation,pH,0.17
+P addition treatment,Standard deviation,gcd,1.694
+P addition treatment,Standard deviation,mRNA-cbbL,2.746
+P addition treatment,Standard deviation,TOC,0.746
+P addition treatment,Coefficient of variation,ammonium N,29.1%
+P addition treatment,Coefficient of variation,Nase,16.7%
+P addition treatment,Coefficient of variation,nifH,33.8%
+P addition treatment,Coefficient of variation,cbbL,31.3%
+P addition treatment,Coefficient of variation,DOC,27.6%
+P addition treatment,Coefficient of variation,amoA,60.8%
+P addition treatment,Coefficient of variation,NOxˉ–N,58.7%
+P addition treatment,Coefficient of variation,LMWOA,27.1%
+P addition treatment,Coefficient of variation,AP,9.4%
+P addition treatment,Coefficient of variation,pH,2%
+P addition treatment,Coefficient of variation,gcd,27.6%
+P addition treatment,Coefficient of variation,mRNA-cbbL,44.8%
+P addition treatment,Coefficient of variation,TOC,25.9%
+N addition treatment,Mean value,ammonium N,15.789
+N addition treatment,Mean value,Nase,0.392
+N addition treatment,Mean value,nifH,0.482
+N addition treatment,Mean value,cbbL,6.25
+N addition treatment,Mean value,DOC,10.1
+N addition treatment,Mean value,amoA,25.4
+N addition treatment,Mean value,NOxˉ–N,29.1
+N addition treatment,Mean value,LMWOA,1.6
+N addition treatment,Mean value,AP,7.91
+N addition treatment,Mean value,pH,7.91
+N addition treatment,Mean value,gcd,9.65
+N addition treatment,Mean value,mRNA-cbbL,7.756
+N addition treatment,Mean value,TOC,3.175
+N addition treatment,Standard deviation,ammonium N,1.892
+N addition treatment,Standard deviation,Nase,0.125
+N addition treatment,Standard deviation,nifH,0.211
+N addition treatment,Standard deviation,cbbL,2.12
+N addition treatment,Standard deviation,DOC,2.89
+N addition treatment,Standard deviation,amoA,4.67
+N addition treatment,Standard deviation,NOxˉ–N,3.1
+N addition treatment,Standard deviation,LMWOA,0.11
+N addition treatment,Standard deviation,AP,0.17
+N addition treatment,Standard deviation,pH,0.17
+N addition treatment,Standard deviation,gcd,2.32
+N addition treatment,Standard deviation,mRNA-cbbL,3.155
+N addition treatment,Standard deviation,TOC,0.874
+N addition treatment,Coefficient of variation,ammonium N,12%
+N addition treatment,Coefficient of variation,Nase,31.9%
+N addition treatment,Coefficient of variation,nifH,43.8%
+N addition treatment,Coefficient of variation,cbbL,33.9%
+N addition treatment,Coefficient of variation,DOC,28.6%
+N addition treatment,Coefficient of variation,amoA,18.4%
+N addition treatment,Coefficient of variation,NOxˉ–N,10.7%
+N addition treatment,Coefficient of variation,LMWOA,6.9%
+N addition treatment,Coefficient of variation,AP,2.1%
+N addition treatment,Coefficient of variation,pH,2.1%
+N addition treatment,Coefficient of variation,gcd,24%
+N addition treatment,Coefficient of variation,mRNA-cbbL,40.7%
+N addition treatment,Coefficient of variation,TOC,27.5%
+CK treatment,Mean value,ammonium N,3.77
+CK treatment,Mean value,Nase,0.401
+CK treatment,Mean value,nifH,0.44
+CK treatment,Mean value,cbbL,3.277
+CK treatment,Mean value,DOC,4.9
+CK treatment,Mean value,amoA,4.235
+CK treatment,Mean value,NOxˉ–N,4.223
+CK treatment,Mean value,LMWOA,0.546
+CK treatment,Mean value,AP,2.266
+CK treatment,Mean value,pH,8.431
+CK treatment,Mean value,gcd,5.724
+CK treatment,Mean value,mRNA-cbbL,1.609
+CK treatment,Mean value,TOC,2.112
+CK treatment,Mean value,TP,1.377
+CK treatment,Mean value,TN,0.085
+CK treatment,Standard deviation,ammonium N,1.225
+CK treatment,Standard deviation,Nase,0.155
+CK treatment,Standard deviation,nifH,0.213
+CK treatment,Standard deviation,cbbL,1.361
+CK treatment,Standard deviation,DOC,2.682
+CK treatment,Standard deviation,amoA,1.213
+CK treatment,Standard deviation,NOxˉ–N,1.215
+CK treatment,Standard deviation,LMWOA,0.095
+CK treatment,Standard deviation,AP,0.763
+CK treatment,Standard deviation,pH,0.174
+CK treatment,Standard deviation,gcd,1.118
+CK treatment,Standard deviation,mRNA-cbbL,0.689
+CK treatment,Standard deviation,TOC,0.601
+CK treatment,Standard deviation,TP,0.078
+CK treatment,Standard deviation,TN,0.016
+CK treatment,Coefficient of variation,ammonium N,32.5%
+CK treatment,Coefficient of variation,Nase,38.7%
+CK treatment,Coefficient of variation,nifH,48.4%
+CK treatment,Coefficient of variation,cbbL,41.5%
+CK treatment,Coefficient of variation,DOC,54.7%
+CK treatment,Coefficient of variation,amoA,28.6%
+CK treatment,Coefficient of variation,NOxˉ–N,28.8%
+CK treatment,Coefficient of variation,LMWOA,17.4%
+CK treatment,Coefficient of variation,AP,33.7%
+CK treatment,Coefficient of variation,pH,2.1%
+CK treatment,Coefficient of variation,gcd,19.5%
+CK treatment,Coefficient of variation,mRNA-cbbL,42.8%
+CK treatment,Coefficient of variation,TOC,28.5%
+CK treatment,Coefficient of variation,TP,5.7%
+CK treatment,Coefficient of variation,TN,18.8%
+The treatment with combined N and P addition,Mean value,ammonium N,17.172
+The treatment with combined N and P addition,Mean value,Nase,0.57
+The treatment with combined N and P addition,Mean value,nifH,0.52
+The treatment with combined N and P addition,Mean value,cbbL,8.78
+The treatment with combined N and P addition,Mean value,DOC,15.877
+The treatment with combined N and P addition,Mean value,amoA,32.567
+The treatment with combined N and P addition,Mean value,NOxˉ–N,31.789
+The treatment with combined N and P addition,Mean value,LMWOA,1.875
+The treatment with combined N and P addition,Mean value,AP,9.275
+The treatment with combined N and P addition,Mean value,pH,7.771
+The treatment with combined N and P addition,Mean value,gcd,12.23
+The treatment with combined N and P addition,Mean value,mRNA-cbbL,11.766
+The treatment with combined N and P addition,Mean value,TOC,3.777
+The treatment with combined N and P addition,Standard deviation,ammonium N,1.953
+The treatment with combined N and P addition,Standard deviation,Nase,0.15
+The treatment with combined N and P addition,Standard deviation,nifH,0.19
+The treatment with combined N and P addition,Standard deviation,cbbL,2.35
+The treatment with combined N and P addition,Standard deviation,DOC,3.746
+The treatment with combined N and P addition,Standard deviation,amoA,6.55
+The treatment with combined N and P addition,Standard deviation,NOxˉ–N,4.017
+The treatment with combined N and P addition,Standard deviation,LMWOA,0.17
+The treatment with combined N and P addition,Standard deviation,AP,0.912
+The treatment with combined N and P addition,Standard deviation,pH,0.157
+The treatment with combined N and P addition,Standard deviation,gcd,2.67
+The treatment with combined N and P addition,Standard deviation,mRNA-cbbL,3.636
+The treatment with combined N and P addition,Standard deviation,TOC,0.91
+The treatment with combined N and P addition,Coefficient of variation,ammonium N,11.4%
+The treatment with combined N and P addition,Coefficient of variation,Nase,26.3%
+The treatment with combined N and P addition,Coefficient of variation,nifH,36.5%
+The treatment with combined N and P addition,Coefficient of variation,cbbL,26.8%
+The treatment with combined N and P addition,Coefficient of variation,DOC,23.6%
+The treatment with combined N and P addition,Coefficient of variation,amoA,20.1%
+The treatment with combined N and P addition,Coefficient of variation,NOxˉ–N,12.6%
+The treatment with combined N and P addition,Coefficient of variation,LMWOA,9.1%
+The treatment with combined N and P addition,Coefficient of variation,AP,9.8%
+The treatment with combined N and P addition,Coefficient of variation,pH,2%
+The treatment with combined N and P addition,Coefficient of variation,gcd,21.8%
+The treatment with combined N and P addition,Coefficient of variation,mRNA-cbbL,30.9%
+The treatment with combined N and P addition,Coefficient of variation,TOC,24.1%
+Natural soil,Mean value,ammonium N,3.634
+Natural soil,Mean value,Nase,0.38
+Natural soil,Mean value,nifH,0.458
+Natural soil,Mean value,cbbL,3.082
+Natural soil,Mean value,DOC,4.613
+Natural soil,Mean value,amoA,4.474
+Natural soil,Mean value,NOxˉ–N,4.552
+Natural soil,Mean value,LMWOA,0.57
+Natural soil,Mean value,AP,2.096
+Natural soil,Mean value,pH,8.391
+Natural soil,Mean value,gcd,5.818
+Natural soil,Mean value,mRNA-cbbL,1.677
+Natural soil,Mean value,TOC,2.273
+Natural soil,Mean value,TP,1.357
+Natural soil,Mean value,TN,0.081
+Natural soil,Standard deviation,ammonium N,1.31
+Natural soil,Standard deviation,Nase,0.138
+Natural soil,Standard deviation,nifH,0.191
+Natural soil,Standard deviation,cbbL,1.417
+Natural soil,Standard deviation,DOC,2.45
+Natural soil,Standard deviation,amoA,1.429
+Natural soil,Standard deviation,NOxˉ–N,1.316
+Natural soil,Standard deviation,LMWOA,0.102
+Natural soil,Standard deviation,AP,0.673
+Natural soil,Standard deviation,pH,0.157
+Natural soil,Standard deviation,gcd,1.308
+Natural soil,Standard deviation,mRNA-cbbL,0.529
+Natural soil,Standard deviation,TOC,0.728
+Natural soil,Standard deviation,TP,0.09
+Natural soil,Standard deviation,TN,0.017
+Natural soil,Coefficient of variation,ammonium N,36%
+Natural soil,Coefficient of variation,Nase,36.3%
+Natural soil,Coefficient of variation,nifH,41.7%
+Natural soil,Coefficient of variation,cbbL,46%
+Natural soil,Coefficient of variation,DOC,53.1%
+Natural soil,Coefficient of variation,amoA,31.9%
+Natural soil,Coefficient of variation,NOxˉ–N,28.9%
+Natural soil,Coefficient of variation,LMWOA,17.9%
+Natural soil,Coefficient of variation,AP,32.1%
+Natural soil,Coefficient of variation,pH,1.9%
+Natural soil,Coefficient of variation,gcd,22.5%
+Natural soil,Coefficient of variation,mRNA-cbbL,31.5%
+Natural soil,Coefficient of variation,TOC,32%
+Natural soil,Coefficient of variation,TP,6.6%
+Natural soil,Coefficient of variation,TN,21%

@@ -1,0 +1,94 @@
+{
+  "component": "rng_track",
+  "kind": "rng_track",
+  "analysed_at": "2026-11-13T16:07:16+00:00",
+  "analysed_at_source": "recorded",
+  "rngdetect_version": "0.1.0",
+  "code_sha256": "3f0d7aa1d74ca016",
+  "index": {
+    "n_streams": 26489,
+    "n_seeds": 1104,
+    "stream_specs": [
+      "numpy_legacy:normal:even",
+      "numpy_legacy:normal:even:w1",
+      "numpy_legacy:normal:odd",
+      "numpy_legacy:normal:odd:w1",
+      "numpy_legacy:uniform",
+      "numpy_legacy:uniform:w1",
+      "numpy_mt19937:normal",
+      "numpy_mt19937:uniform",
+      "numpy_pcg64:normal",
+      "numpy_pcg64:uniform",
+      "python_random:normal:even",
+      "python_random:normal:even:w1",
+      "python_random:normal:normalvariate",
+      "python_random:normal:odd",
+      "python_random:normal:odd:w1",
+      "python_random:uniform",
+      "python_random:uniform:w1",
+      "r_mt:normal:even",
+      "r_mt:normal:odd",
+      "r_mt:uniform",
+      "stata_kiss32:normal:invnormal",
+      "stata_kiss32:uniform",
+      "stata_mt64:normal:invnormal",
+      "stata_mt64:uniform"
+    ],
+    "raw_length": 16000,
+    "fingerprint_sha256": "45313675b89758c5"
+  },
+  "options": {
+    "margin_bits": 36.0,
+    "gpu": true,
+    "jobs": 8,
+    "index": "/home/dan/.cache/rngdetect/index",
+    "n_streams": 26489,
+    "corpus": "/media/dan/data/metascience_datasets/datasets/europepmc_oa_fulltext-xml_2026-07-25"
+  },
+  "inputs": [
+    {
+      "file": "10.1038--s41467-025-62425-2.xml",
+      "sha256": "d27238db6b76d23c314acfb1f609de59572525d168787d6e328d354a7e8b2c46",
+      "analysed_at": "2026-11-08T06:30:44+00:00",
+      "seconds": null,
+      "error": null,
+      "n_sequences": 2,
+      "n_tested": 2,
+      "sequence_stats": {
+        "jats_table": {
+          "n_ge_8": 2,
+          "tables": 1
+        }
+      },
+      "inventory": {
+        "tables": 1
+      },
+      "n_hits_all_tiers": 0
+    },
+    {
+      "file": "supplementary/41467_2025_62425_MOESM4_ESM.xlsx",
+      "sha256": "9d3a4dc7beaa08d547d6c3cc65a8b0ed4ec9639ec1116504f149fac4b9ec8e98",
+      "analysed_at": "2026-11-13T16:07:16+00:00",
+      "seconds": null,
+      "error": null,
+      "n_sequences": 548,
+      "n_tested": 548,
+      "sequence_stats": {
+        "tabular": {
+          "n_ge_8": 548
+        }
+      },
+      "inventory": null,
+      "n_hits_all_tiers": 1
+    }
+  ],
+  "n_findings": 1,
+  "n_tier3_not_filed": 0,
+  "source": {
+    "kind": "europepmc_oa_fulltext_xml",
+    "shard": "PMC12310001_PMC12320000",
+    "pmcid": "PMC12314028",
+    "pmcid_ver": "PMC12314028.1",
+    "doi": "10.1038/s41467-025-62425-2"
+  }
+}

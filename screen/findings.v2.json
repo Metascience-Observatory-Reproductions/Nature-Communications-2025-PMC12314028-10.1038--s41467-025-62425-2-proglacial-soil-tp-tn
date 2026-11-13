@@ -1,0 +1,202 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1038--s41467-025-62425-2",
+  "run_id": "r_rng_83450080dfcf5424",
+  "paper_metadata": {
+    "authors": "Hongyang Sun, Dong Yu, Jun Zhou, Yang Chen",
+    "journal": "Nature Communications",
+    "year": 2025,
+    "doi": "10.1038/s41467-025-62425-2",
+    "journal_normalized": "Nature Communications",
+    "authors_list": [
+      {
+        "given": "Hongyang",
+        "family": "Sun",
+        "full": "Hongyang Sun"
+      },
+      {
+        "given": "Dong",
+        "family": "Yu",
+        "full": "Dong Yu"
+      },
+      {
+        "given": "Jun",
+        "family": "Zhou",
+        "full": "Jun Zhou"
+      },
+      {
+        "given": "Yang",
+        "family": "Chen",
+        "full": "Yang Chen"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_41467_2025_62425_moesm4__ck_treatment_r_mt_0",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "41467_2025_62425_MOESM4_ESM.xlsx sheet CK treatment, column 'g/kg': 90 values reproduce R…",
+      "description": "41467_2025_62425_MOESM4_ESM.xlsx sheet CK treatment, column 'g/kg': 90 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a R generator emits after set.seed(0) (largest residual 1.3e-03 of the value range; a chance match this close is expected about 10^-175 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "41467_2025_62425_MOESM4_ESM.xlsx sheet CK treatment, column 'g/kg', cells N4:N93",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "41467_2025_62425_MOESM4_ESM.xlsx",
+        "page": null,
+        "generator": "r_mt:normal:even",
+        "seed": 0,
+        "stream_position": 4770,
+        "n_values": 90,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 582.2,
+        "log10_chance": -175.3,
+        "sheet": "CK treatment",
+        "column": "g/kg",
+        "cells": [
+          "N4:N93"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          1.365,
+          1.177,
+          1.392,
+          1.337,
+          1.281,
+          1.282,
+          1.318,
+          1.354,
+          1.445,
+          1.431,
+          1.309,
+          1.31,
+          1.344,
+          1.26,
+          1.332,
+          1.449,
+          1.403,
+          1.411,
+          1.405,
+          1.546
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          1.364951,
+          1.17691,
+          1.391937,
+          1.336734,
+          1.280808,
+          1.282104,
+          1.317994,
+          1.354235,
+          1.445233,
+          1.431118,
+          1.308996,
+          1.309792,
+          1.343765,
+          1.260288,
+          1.332452,
+          1.448641,
+          1.403185,
+          1.410757,
+          1.404825,
+          1.545914
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "r_mt:normal:even",
+            "seed": 0,
+            "offset": 4770,
+            "n": 90,
+            "obs_start": 0,
+            "obs_end": 90,
+            "axis": "column",
+            "family": "g/kg",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.001337585502876871,
+            "excess_bits": 582.1708083175681,
+            "log10_chance": -175.25087590353397,
+            "loc": null,
+            "scale": null,
+            "a": 1.3859661129241196,
+            "b": 0.0762359390221764,
+            "max_abs_resid": 0.0005069449055903341,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 1.386,
+              "b": 0.07626,
+              "decimals": 5,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- r_mt, seed 0: 1 matched block(s) ----\nset.seed(0)\n# stream position 4770: sheet CK treatment g/kg axis column [family] obs[0:90] (source coordinate units; tier 1, n=90, max|resid|=5.07e-04)\nrnorm(90, 1.38597, 0.0762359)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1"
+          ],
+          "all_reproduced": true,
+          "python": null,
+          "r": "90 of 90 claimed values reproduced in R.",
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/41467_2025_62425_MOESM4_ESM.xlsx",
+          "cells": [
+            "N4:N93"
+          ],
+          "label": "g/kg",
+          "approximate": false,
+          "sheet": "CK treatment"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen '41467_2025_62425_MOESM4_ESM.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/41467_2025_62425_MOESM4_ESM.xlsx, sheet 'CK treatment').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_eec10cef94ab2471",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1038--s41467-025-62425-2.xml: 1 table(s) with cells, 2 numeric column(s)/row(s) of 8 or more values searched; 41467_2025_62425_MOESM4_ESM.xlsx: 548 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T16:07:16+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Large-scale experimental evidence of carbon-mediated N and P co-amplification in proglacial soils"
+}
