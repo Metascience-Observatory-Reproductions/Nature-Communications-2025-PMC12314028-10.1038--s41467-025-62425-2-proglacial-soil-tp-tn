@@ -12,6 +12,10 @@ Sun H., Yu D., Zhou J., Chen Y. "Large-scale experimental evidence of carbon-med
 [doi:10.1038/s41467-025-62425-2](https://doi.org/10.1038/s41467-025-62425-2) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12314028).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Data availability statement says "Source data are provided with this paper. They are available as data files in the Supplementary_Information.pdf and Source Data file.xlsx." The workbook (`41467_2025_62425_MOESM4_ESM.xlsx`) has one sheet per treatment ("CK treatment", "N addition treatment", "P addition treatment", "combined N and P addition", "Natural soil"), each with 90 rows, plus "soil property data" (10 rows) and "Statistical parameters". `PMC12314028-proglacial-soil-tp-tn.csv` is the CK treatment sheet (15 columns, 90 rows); `transcribe.py` writes it and the other sheets as CSV.
@@ -151,7 +155,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National Natural Science Foundation of China [grant numbers: 42271073 (H.S.), 42477329 (J.Z.) and 42311540015 (J.Z.)] and supported by the Southwest Minzu University Research Startup Funds[RQD2024012 (H.S.)] and Qinghai-Tibet Plateau unique grass germplasm resources and grassland ecological restoration innovation team project [2024CXTD11 (H.S.)]. The funders had no role in study design, data collection and interpretation, or the decision to submit the work for publication."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
