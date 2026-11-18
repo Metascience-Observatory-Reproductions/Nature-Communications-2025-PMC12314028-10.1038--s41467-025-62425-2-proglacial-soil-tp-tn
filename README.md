@@ -69,7 +69,7 @@ First and last rows of both columns; `compare.csv` has all 90 rows. Generated va
 2. **The "Statistical parameters" sheet matches the columns.** Its means and SDs equal those recomputed from the columns for all 69 columns of the five 90-row sheets (rounded as printed).
 3. **TP and TN stand apart in the CK sheet.** The other 13 columns have 78 pairwise correlations with median |r| 0.56 (range 0.16-0.97, for example cbbL and mRNA-cbbL 0.97, DOC and TOC 0.96). TP's |r| with those columns has median 0.13 and maximum 0.22; TN's median 0.16 and maximum 0.20; TP vs TN is -0.06.
 4. **Fig. 1's regression statements hold.** On the CK sheet (n = 90) AP vs ammonium N has p = 2.4e-21 and AP vs NOx-N p = 2.6e-10 (the paper: p < 0.001), while AP vs TP (p = 0.073), TN vs ammonium N (0.078), TN vs NOx-N (0.064) and TN vs TP (0.55) are above 0.05, as the Results say.
-5. **No other column is a window of this stream.** Each of the other 65 columns of the five sheets was compared with every 90-draw window of 300,000 `rnorm` and `runif` draws of `set.seed(0)`: best |r| 0.55 and 0.54, chance level. The original screen's records (`screen/run_meta.json`, `screen/findings.v2.json`) show that it searched 548 numeric columns and rows of the workbook against 1,104 seeds (first 16,000 draws of each generator family) and flagged only TP.
+5. **No other column is a window of this stream.** Each of the other 65 columns of the five sheets was compared with every 90-draw window of 300,000 `rnorm` and `runif` draws of `set.seed(0)`: best |r| 0.55 and 0.54, chance level. The original screen's records (the screen's run record, `screen/findings.v2.json`) show that it searched 548 numeric columns and rows of the workbook against 1,104 seeds (first 16,000 draws of each generator family) and flagged only TP.
 6. **Natural soil TP and TN follow the same blocks, loosely.** They correlate with the same stream blocks at r = 0.950 (TP) and 0.917 (TN), but the best straight-line fit leaves residuals up to 0.050 and 0.013, against a printed step of 0.001, so they are not reproduced. Row by row, Natural soil columns correlate with the CK columns at r = 0.80-0.95.
 
 ## Not explained
@@ -139,7 +139,7 @@ cover the rest of the reproduction.
 | `replay.R` | the same recipe in base R |
 | `compare.csv` | published, generated and diff for every TP and TN cell |
 | `checks.py` | the supporting observations above |
-| `screen/` | the original screen's `run_meta.json` and `findings.v2.json` (one finding: TP) |
+| `screen/` | the original screen's `findings.v2.json` (one finding: TP) |
 | `requirements.txt` | `numpy`, `scipy` |
 | `sources/` | the workbook and the article XML (not committed) |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
